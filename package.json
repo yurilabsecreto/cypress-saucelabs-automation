@@ -1,0 +1,35 @@
+{
+  "name": "sauce-cy",
+  "version": "1.0.0",
+  "description": "Projeto Cypress para automação de testes do site SauceDemo",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress run",
+    "open": "cypress open",
+    "test:chrome": "cypress run --browser chrome",
+    "test:firefox": "cypress run --browser firefox",
+    "test:headed": "cypress run --headed",
+    "test:allure": "cypress run --reporter mochawesome",
+    "test:allure:headed": "cypress run --headed --reporter mochawesome",
+    "allure:generate": "allure generate allure-results --clean",
+    "allure:open": "allure open allure-report",
+    "allure:serve": "allure serve allure-results",
+    "test:report": "npm run test:allure && npm run allure:generate && npm run allure:open",
+    "test:report:headed": "npm run test:allure:headed && npm run allure:generate && npm run allure:open"
+  },
+  "keywords": [
+    "cypress",
+    "automation",
+    "testing",
+    "e2e",
+    "allure",
+    "reporting"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "allure-commandline": "^2.34.1",
+    "cypress": "^14.3.3",
+    "mochawesome": "^7.1.3"
+  }
+}

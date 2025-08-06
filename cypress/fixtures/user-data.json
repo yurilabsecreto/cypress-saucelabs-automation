@@ -1,0 +1,28 @@
+
+{
+  "standardUser": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "lockedOutUser": {
+    "username": "locked_out_user",
+    "password": "secret_sauce"
+  },
+  "problemUser": {
+    "username": "problem_user",
+    "password": "secret_sauce"
+  },
+  "performanceGlitchUser": {
+    "username": "performance_glitch_user",
+    "password": "secret_sauce"
+  },
+  "invalidUser": {
+    "username": "usuario_inexistente",
+    "password": "senha_incorreta"
+  },
+  "checkoutInfo": {
+    "firstName": "João",
+    "lastName": "Silva",
+    "postalCode": "12345"
+  }
+}
